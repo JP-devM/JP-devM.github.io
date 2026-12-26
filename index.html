@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joseph Power</title>
+<meta name="description" content="Joseph Power: IT manager and network engineer in Japan. Networking, security, Kubernetes, PHP/Laravel and TypeScript.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d3a5f'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23fff' text-anchor='middle'%3EJP%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #faf9f6;
+    --ink: #1c1d1f;
+    --muted: #5d6066;
+    --rule: #dcdad3;
+    --link: #1d3a5f;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15171a;
+      --ink: #e7e6e2;
+      --muted: #9a9da3;
+      --rule: #2e3136;
+      --link: #9dbfe8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  main {
+    max-width: 41rem;
+    margin: 0 auto;
+    padding: clamp(2.5rem, 9vw, 6rem) 1.5rem 4rem;
+  }
+  h1 {
+    margin: 0 0 .35rem;
+    font: 400 clamp(2.2rem, 7vw, 3rem)/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .role { margin: 0 0 1.5rem; color: var(--muted); }
+  .lede { margin: 0; font-size: 1.08rem; }
+  h2 {
+    margin: 3rem 0 0;
+    padding-bottom: .5rem;
+    border-bottom: 1px solid var(--rule);
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+  .projects { list-style: none; margin: 0; padding: 0; }
+  .projects li { padding: 1.25rem 0; border-bottom: 1px solid var(--rule); }
+  .projects h3 {
+    margin: 0 0 .25rem;
+    font: 400 1.35rem/1.25 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  .projects p { margin: 0; }
+  .projects .meta { margin-top: .4rem; font-size: .9rem; color: var(--muted); }
+  .projects .meta a { margin-right: 1rem; }
+  dl { margin: 0; }
+  dl div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--rule); }
+  dt { color: var(--muted); }
+  dd { margin: 0; }
+  @media (max-width: 30rem) {
+    dl div { grid-template-columns: 1fr; gap: 0; }
+  }
+  .plain { margin: 1rem 0 0; }
+  .links { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Joseph Power</h1>
+    <p class="role">IT manager and network engineer · Tokyo, Japan</p>
+    <p class="lede">I run IT for companies end to end: networks, security, servers, cloud and the people who use them. I also build the tools I need, mostly in PHP/Laravel and TypeScript.</p>
+  </header>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <ul class="projects">
+      <li>
+        <h3><a href="/groundtrack/">Groundtrack</a></h3>
+        <p>Contact-planning console for radar satellites: ground tracks, footprints and pass prediction from public orbit data.</p>
+        <p class="meta"><a href="/groundtrack/">Open the app</a><a href="https://github.com/JP-devM/groundtrack">Source</a>React · TypeScript</p>
+      </li>
+      <li>
+        <h3><a href="/qurrat-al-absar/">Qurrat al-Absar</a></h3>
+        <p>A reader for the sira poem of al-Lamti, fully vowelled, with al-Majlisi's commentary and English.</p>
+        <p class="meta"><a href="/qurrat-al-absar/">Open the reader</a><a href="https://github.com/JP-devM/qurrat-al-absar">Source</a>Arabic · English</p>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <dl>
+      <div><dt>Networking and security</dt><dd>Routing and switching, firewalls (Check Point, Fortinet), Zscaler, Active Directory, Linux</dd></div>
+      <div><dt>Kubernetes networking</dt><dd>Studying for the Certified Kubernetes Network Engineer (CKNE) exam, with a focus on Cilium and eBPF</dd></div>
+      <div><dt>Web development</dt><dd>PHP, Laravel, MySQL/MariaDB, Apache, JavaScript/TypeScript, Vue, React</dd></div>
+      <div><dt>Languages</dt><dd>English (native), Japanese (fluent), Arabic (fluent)</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="certs">
+    <h2 id="certs">Certifications</h2>
+    <p class="plain">NIST CSF 2.0 Lead Implementer · Zscaler administrator · Fortinet FCF · IBM Cybersecurity Analyst · CRCMP · CJSOXE · TSecTPro</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <ul class="links">
+      <li><a href="https://github.com/JP-devM">GitHub</a></li>
+      <li><a href="https://himalayas.app/@josephpower">Himalayas</a></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
